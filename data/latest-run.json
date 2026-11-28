@@ -1,175 +1,91 @@
 {
-  "captured_at": "2026-11-28T06:16:32.267Z",
+  "captured_at": "2026-11-28T19:31:12.621Z",
   "catalog": {
-    "previous": 1977,
-    "current": 2000,
+    "previous": 2000,
+    "current": 2009,
     "target": 3000,
     "maximum": 6000
   },
   "admission": {
-    "admittedThisRun": 23,
-    "admittedEarlierToday": 0,
+    "admittedThisRun": 9,
+    "admittedEarlierToday": 23,
     "dailyAdmissionLimit": 450,
     "removedThisRun": 0,
-    "eligibleCandidates": 23,
+    "eligibleCandidates": 9,
     "mode": "initial-ramp"
   },
   "collection": {
     "githubRequests": 18,
     "githubAuthenticated": true,
-    "githubPageStart": 8,
-    "githubNextPage": 1,
+    "githubPageStart": 1,
+    "githubNextPage": 4,
     "githubPagesPerRun": 3,
-    "githubCandidates": 1696,
+    "githubCandidates": 1504,
     "registryRequests": 12,
-    "registryCandidates": 343,
-    "mergedCandidates": 2038
+    "registryCandidates": 344,
+    "mergedCandidates": 1843
   },
   "trend_counts": {
-    "surging": 14,
-    "rising": 139,
-    "stable": 1263,
-    "active": 528,
-    "popular": 53
+    "surging": 25,
+    "rising": 149,
+    "active": 524,
+    "stable": 1264,
+    "popular": 44
   },
   "admitted": [
     {
-      "repository": "nstdata-ai/nstdata-mcp-server",
-      "heat_score": 33.9,
-      "metadata_quality_score": 78,
-      "stars": 41
+      "repository": "atomsai/contextdb-mcp-plugin",
+      "heat_score": 29.9,
+      "metadata_quality_score": 75,
+      "stars": 0
     },
     {
-      "repository": "debugmcp/mcp-debugger",
-      "heat_score": 32.1,
+      "repository": "paulomac1000/ha-mcp-readonly",
+      "heat_score": 27.6,
       "metadata_quality_score": 70,
-      "stars": 197
+      "stars": 45
     },
     {
-      "repository": "tiptreesystems/lacuna-research-mcp",
-      "heat_score": 32,
+      "repository": "samson-art/transcriptor-mcp",
+      "heat_score": 25.9,
       "metadata_quality_score": 83,
-      "stars": 85
-    },
-    {
-      "repository": "blakestone-x/jev-mcp",
-      "heat_score": 30.9,
-      "metadata_quality_score": 70,
       "stars": 25
     },
     {
-      "repository": "oaslananka/easyeda-mcp-pro",
-      "heat_score": 30.2,
+      "repository": "therealm-tech/oas2mcp",
+      "heat_score": 25.5,
+      "metadata_quality_score": 70,
+      "stars": 13
+    },
+    {
+      "repository": "figranium/figranium-mcp",
+      "heat_score": 25.5,
       "metadata_quality_score": 83,
-      "stars": 77
+      "stars": 7
     },
     {
-      "repository": "durmem/durmem",
-      "heat_score": 30,
-      "metadata_quality_score": 75,
-      "stars": 0
-    },
-    {
-      "repository": "espenator/embodier-brain",
-      "heat_score": 30,
-      "metadata_quality_score": 75,
-      "stars": 0
-    },
-    {
-      "repository": "cresva/mcp",
-      "heat_score": 29.9,
-      "metadata_quality_score": 75,
-      "stars": 0
-    },
-    {
-      "repository": "felpra-ai/felpra-trading-mcp",
-      "heat_score": 29.9,
-      "metadata_quality_score": 75,
-      "stars": 0
-    },
-    {
-      "repository": "ruhu-inc/open-alvary-skills",
-      "heat_score": 29.9,
-      "metadata_quality_score": 75,
-      "stars": 0
-    },
-    {
-      "repository": "autoposterai/mcp",
-      "heat_score": 29.8,
-      "metadata_quality_score": 75,
-      "stars": 0
-    },
-    {
-      "repository": "discera-ai/discera-mcp",
-      "heat_score": 29.8,
-      "metadata_quality_score": 75,
-      "stars": 0
-    },
-    {
-      "repository": "honeynudger/deepsieve-plugin",
-      "heat_score": 29.8,
-      "metadata_quality_score": 75,
-      "stars": 0
-    },
-    {
-      "repository": "genkite-ai/genkite-mcp",
-      "heat_score": 29.7,
-      "metadata_quality_score": 75,
-      "stars": 0
-    },
-    {
-      "repository": "ttpears/bookstack-mcp",
-      "heat_score": 28.5,
-      "metadata_quality_score": 70,
-      "stars": 60
-    },
-    {
-      "repository": "aznan-triks/mcp-for-azgaar",
-      "heat_score": 27.2,
-      "metadata_quality_score": 70,
-      "stars": 5
-    },
-    {
-      "repository": "yshalsager/mcp-4get",
-      "heat_score": 24.9,
+      "repository": "abdullahmalik17/digital-fte",
+      "heat_score": 23.7,
       "metadata_quality_score": 78,
-      "stars": 18
+      "stars": 12
     },
     {
-      "repository": "joshstrange/bookorbit-mcp",
-      "heat_score": 24.7,
-      "metadata_quality_score": 70,
+      "repository": "piyushtanwani/dau-buddy",
+      "heat_score": 22.8,
+      "metadata_quality_score": 62,
       "stars": 7
     },
     {
-      "repository": "tfscharff/doi-mcp",
-      "heat_score": 24.6,
-      "metadata_quality_score": 70,
-      "stars": 18
-    },
-    {
-      "repository": "c47-inc/mcp-film",
-      "heat_score": 24,
-      "metadata_quality_score": 75,
+      "repository": "hktari/toshl-mcp-server",
+      "heat_score": 22.3,
+      "metadata_quality_score": 62,
       "stars": 7
     },
     {
-      "repository": "abeperl/sefaria-mcp-server",
-      "heat_score": 22.9,
-      "metadata_quality_score": 70,
-      "stars": 10
-    },
-    {
-      "repository": "pauling-ai/youtube-mcp-server",
-      "heat_score": 22.1,
-      "metadata_quality_score": 70,
-      "stars": 39
-    },
-    {
-      "repository": "cyanheads/wikipedia-mcp-server",
-      "heat_score": 21.9,
+      "repository": "psyb0t/docker-telethon-plus",
+      "heat_score": 21.3,
       "metadata_quality_score": 83,
-      "stars": 6
+      "stars": 5
     }
   ],
   "removed": [],
