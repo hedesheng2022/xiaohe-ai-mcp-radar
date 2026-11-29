@@ -1,91 +1,103 @@
 {
-  "captured_at": "2026-11-28T19:31:12.621Z",
+  "captured_at": "2026-11-29T19:31:13.804Z",
   "catalog": {
-    "previous": 2000,
-    "current": 2009,
+    "previous": 2009,
+    "current": 2020,
     "target": 3000,
     "maximum": 6000
   },
   "admission": {
-    "admittedThisRun": 9,
-    "admittedEarlierToday": 23,
+    "admittedThisRun": 11,
+    "admittedEarlierToday": 0,
     "dailyAdmissionLimit": 450,
     "removedThisRun": 0,
-    "eligibleCandidates": 9,
+    "eligibleCandidates": 11,
     "mode": "initial-ramp"
   },
   "collection": {
     "githubRequests": 18,
     "githubAuthenticated": true,
-    "githubPageStart": 1,
-    "githubNextPage": 4,
+    "githubPageStart": 4,
+    "githubNextPage": 7,
     "githubPagesPerRun": 3,
-    "githubCandidates": 1504,
+    "githubCandidates": 1698,
     "registryRequests": 12,
-    "registryCandidates": 344,
-    "mergedCandidates": 1843
+    "registryCandidates": 347,
+    "mergedCandidates": 2042
   },
   "trend_counts": {
-    "surging": 25,
-    "rising": 149,
-    "active": 524,
-    "stable": 1264,
-    "popular": 44
+    "surging": 21,
+    "rising": 123,
+    "active": 521,
+    "popular": 54,
+    "stable": 1298
   },
   "admitted": [
     {
-      "repository": "atomsai/contextdb-mcp-plugin",
+      "repository": "kendallwashington77/mcp-server-aster-dex",
+      "heat_score": 35.5,
+      "metadata_quality_score": 78,
+      "stars": 46
+    },
+    {
+      "repository": "qduijvh04/mcp-server-lighter",
+      "heat_score": 34.1,
+      "metadata_quality_score": 78,
+      "stars": 29
+    },
+    {
+      "repository": "didroai/sap-ui-mcp",
+      "heat_score": 33.4,
+      "metadata_quality_score": 83,
+      "stars": 26
+    },
+    {
+      "repository": "snseam/boss-zhipin-mcp",
+      "heat_score": 31.3,
+      "metadata_quality_score": 70,
+      "stars": 168
+    },
+    {
+      "repository": "evonxai/evonx-mcp",
+      "heat_score": 30,
+      "metadata_quality_score": 75,
+      "stars": 0
+    },
+    {
+      "repository": "circuittwin/mcp",
       "heat_score": 29.9,
       "metadata_quality_score": 75,
       "stars": 0
     },
     {
-      "repository": "paulomac1000/ha-mcp-readonly",
-      "heat_score": 27.6,
-      "metadata_quality_score": 70,
-      "stars": 45
+      "repository": "adambdooley/foundry-vtt-mcp",
+      "heat_score": 29.5,
+      "metadata_quality_score": 62,
+      "stars": 89
     },
     {
-      "repository": "samson-art/transcriptor-mcp",
-      "heat_score": 25.9,
+      "repository": "acquisity/skills",
+      "heat_score": 27.5,
       "metadata_quality_score": 83,
-      "stars": 25
+      "stars": 0
     },
     {
-      "repository": "therealm-tech/oas2mcp",
+      "repository": "hochfrequenz/sapgui.mcp",
       "heat_score": 25.5,
-      "metadata_quality_score": 70,
-      "stars": 13
-    },
-    {
-      "repository": "figranium/figranium-mcp",
-      "heat_score": 25.5,
-      "metadata_quality_score": 83,
-      "stars": 7
-    },
-    {
-      "repository": "abdullahmalik17/digital-fte",
-      "heat_score": 23.7,
       "metadata_quality_score": 78,
-      "stars": 12
+      "stars": 22
     },
     {
-      "repository": "piyushtanwani/dau-buddy",
-      "heat_score": 22.8,
-      "metadata_quality_score": 62,
+      "repository": "vijaydeepsinha/harbor",
+      "heat_score": 23,
+      "metadata_quality_score": 78,
+      "stars": 10
+    },
+    {
+      "repository": "bilaltariq01/instagram-analytics-mcp",
+      "heat_score": 22,
+      "metadata_quality_score": 78,
       "stars": 7
-    },
-    {
-      "repository": "hktari/toshl-mcp-server",
-      "heat_score": 22.3,
-      "metadata_quality_score": 62,
-      "stars": 7
-    },
-    {
-      "repository": "psyb0t/docker-telethon-plus",
-      "heat_score": 21.3,
-      "metadata_quality_score": 83,
-      "stars": 5
     }
   ],
   "removed": [],
