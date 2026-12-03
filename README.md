@@ -8,7 +8,7 @@
 - [查看本次采集报告](data/latest-run.json)
 - [了解热度与准入规则](docs/scoring-method.md)
 
-数据快照：`2026-11-30T19:35:57.059Z`。本仓库每天在网站成功发布后同步；如果网站发布失败，GitHub 数据不会抢先更新。
+数据快照：`2026-12-03T19:37:59.274Z`。本仓库每天在网站成功发布后同步；如果网站发布失败，GitHub 数据不会抢先更新。
 
 > 自动采集、热度排名和元数据完整度检查不等于安装实测、安全审计或官方推荐。安装前请回到上游仓库核对 README、权限、许可证和最新版本，并从只读测试开始。
 
@@ -16,26 +16,26 @@
 
 | 排名 | MCP | 分类 | Stars | 热度 | 详情 |
 | ---: | --- | --- | ---: | ---: | --- |
-| 1 | [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) | 浏览器与测试 | 59,813 | 77.9 | [中文资料](https://ai.xiao-he.top/mcp/chrome-devtools-mcp.html) |
-| 2 | [mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | 项目资料 | 36,138 | 77.7 | [中文资料](https://ai.xiao-he.top/mcp/blender-mcp.html) |
-| 3 | [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) | 项目资料 | 49,286 | 77.7 | [中文资料](https://ai.xiao-he.top/mcp/codebase-memory-mcp.html) |
-| 4 | [Context7](https://github.com/upstash/context7) | 技术文档 | 65,583 | 77.6 | [中文资料](https://ai.xiao-he.top/mcp/context7.html) |
-| 5 | [Playwright MCP](https://github.com/microsoft/playwright-mcp) | 浏览器与测试 | 40,248 | 77.6 | [中文资料](https://ai.xiao-he.top/mcp/playwright-mcp.html) |
-| 6 | [GitHub MCP Server](https://github.com/github/github-mcp-server) | 代码与协作 | 34,812 | 77.5 | [中文资料](https://ai.xiao-he.top/mcp/github-mcp.html) |
-| 7 | [apify-mcp-server](https://github.com/apify/apify-mcp-server) | 项目资料 | 18,293 | 77.4 | [中文资料](https://ai.xiao-he.top/mcp/apify-mcp-server.html) |
-| 8 | [Filesystem MCP Server](https://github.com/modelcontextprotocol/servers) | 文件与自动化 | 92,277 | 77.2 | [中文资料](https://ai.xiao-he.top/mcp/filesystem-mcp.html) |
-| 9 | [Memory MCP Server](https://github.com/modelcontextprotocol/servers) | 知识与文档 | 92,277 | 77.2 | [中文资料](https://ai.xiao-he.top/mcp/memory-mcp.html) |
-| 10 | [Time MCP Server](https://github.com/modelcontextprotocol/servers) | 文件与自动化 | 92,277 | 77.2 | [中文资料](https://ai.xiao-he.top/mcp/time-mcp.html) |
-| 11 | [xiaohongshu-mcp](https://github.com/xpzouying/xiaohongshu-mcp) | 项目资料 | 17,366 | 77 | [中文资料](https://ai.xiao-he.top/mcp/xiaohongshu-mcp.html) |
-| 12 | [Windows-MCP](https://github.com/CursorTouch/Windows-MCP) | 项目资料 | 12,260 | 76.3 | [中文资料](https://ai.xiao-he.top/mcp/windows-mcp.html) |
-| 13 | [unity-mcp](https://github.com/CoplayDev/unity-mcp) | 项目资料 | 16,258 | 75.6 | [中文资料](https://ai.xiao-he.top/mcp/coplaydev-unity-mcp.html) |
-| 14 | [mobile-mcp](https://github.com/mobile-next/mobile-mcp) | 项目资料 | 10,964 | 75.4 | [中文资料](https://ai.xiao-he.top/mcp/mobile-mcp.html) |
-| 15 | [Firecrawl MCP Server](https://github.com/firecrawl/firecrawl-mcp-server) | 搜索与研究 | 7,957 | 75.3 | [中文资料](https://ai.xiao-he.top/mcp/firecrawl-mcp.html) |
-| 16 | [MCP Toolbox for Databases](https://github.com/googleapis/mcp-toolbox) | 数据库 | 16,988 | 75.2 | [中文资料](https://ai.xiao-he.top/mcp/mcp-toolbox-databases.html) |
-| 17 | [ha-mcp](https://github.com/homeassistant-ai/ha-mcp) | 项目资料 | 8,160 | 75.1 | [中文资料](https://ai.xiao-he.top/mcp/ha-mcp.html) |
-| 18 | [gemini-notebook-mcp-cli](https://github.com/jacob-bd/gemini-notebook-mcp-cli) | 项目资料 | 6,638 | 74.5 | [中文资料](https://ai.xiao-he.top/mcp/gemini-notebook-mcp-cli.html) |
-| 19 | [ida-pro-mcp](https://github.com/mrexodia/ida-pro-mcp) | 项目资料 | 13,612 | 74.3 | [中文资料](https://ai.xiao-he.top/mcp/ida-pro-mcp.html) |
-| 20 | [ghidra-mcp](https://github.com/bethington/ghidra-mcp) | 项目资料 | 6,388 | 74.2 | [中文资料](https://ai.xiao-he.top/mcp/ghidra-mcp.html) |
+| 1 | [anki-mcp-server](https://github.com/ankimcp/anki-mcp-server) | 项目资料 | 590 | 80.7 | [中文资料](https://ai.xiao-he.top/mcp/ankimcp-anki-mcp-server.html) |
+| 2 | [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) | 浏览器与测试 | 60,203 | 77.9 | [中文资料](https://ai.xiao-he.top/mcp/chrome-devtools-mcp.html) |
+| 3 | [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) | 项目资料 | 49,526 | 77.9 | [中文资料](https://ai.xiao-he.top/mcp/codebase-memory-mcp.html) |
+| 4 | [apify-mcp-server](https://github.com/apify/apify-mcp-server) | 项目资料 | 18,981 | 77.8 | [中文资料](https://ai.xiao-he.top/mcp/apify-mcp-server.html) |
+| 5 | [Context7](https://github.com/upstash/context7) | 技术文档 | 65,795 | 77.8 | [中文资料](https://ai.xiao-he.top/mcp/context7.html) |
+| 6 | [GitHub MCP Server](https://github.com/github/github-mcp-server) | 代码与协作 | 34,922 | 77.8 | [中文资料](https://ai.xiao-he.top/mcp/github-mcp.html) |
+| 7 | [Playwright MCP](https://github.com/microsoft/playwright-mcp) | 浏览器与测试 | 40,440 | 77.7 | [中文资料](https://ai.xiao-he.top/mcp/playwright-mcp.html) |
+| 8 | [mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | 项目资料 | 36,815 | 77.6 | [中文资料](https://ai.xiao-he.top/mcp/blender-mcp.html) |
+| 9 | [MCP Toolbox for Databases](https://github.com/googleapis/mcp-toolbox) | 数据库 | 17,037 | 77.5 | [中文资料](https://ai.xiao-he.top/mcp/mcp-toolbox-databases.html) |
+| 10 | [xiaohongshu-mcp](https://github.com/xpzouying/xiaohongshu-mcp) | 项目资料 | 17,435 | 77.2 | [中文资料](https://ai.xiao-he.top/mcp/xiaohongshu-mcp.html) |
+| 11 | [ida-pro-mcp](https://github.com/mrexodia/ida-pro-mcp) | 项目资料 | 13,675 | 76.7 | [中文资料](https://ai.xiao-he.top/mcp/ida-pro-mcp.html) |
+| 12 | [Windows-MCP](https://github.com/CursorTouch/Windows-MCP) | 项目资料 | 12,419 | 76.5 | [中文资料](https://ai.xiao-he.top/mcp/windows-mcp.html) |
+| 13 | [openharness](https://github.com/autonomous-ai/openharness) | 项目资料 | 1,563 | 76 | [中文资料](https://ai.xiao-he.top/mcp/openharness.html) |
+| 14 | [mobile-mcp](https://github.com/mobile-next/mobile-mcp) | 项目资料 | 11,070 | 76 | [中文资料](https://ai.xiao-he.top/mcp/mobile-mcp.html) |
+| 15 | [anki-mcp-server-addon](https://github.com/ankimcp/anki-mcp-server-addon) | 项目资料 | 114 | 75.7 | [中文资料](https://ai.xiao-he.top/mcp/anki-mcp-server-addon.html) |
+| 16 | [ha-mcp](https://github.com/homeassistant-ai/ha-mcp) | 项目资料 | 8,237 | 75.3 | [中文资料](https://ai.xiao-he.top/mcp/ha-mcp.html) |
+| 17 | [unity-mcp](https://github.com/CoplayDev/unity-mcp) | 项目资料 | 16,378 | 75.2 | [中文资料](https://ai.xiao-he.top/mcp/coplaydev-unity-mcp.html) |
+| 18 | [Firecrawl MCP Server](https://github.com/firecrawl/firecrawl-mcp-server) | 搜索与研究 | 7,977 | 75.2 | [中文资料](https://ai.xiao-he.top/mcp/firecrawl-mcp.html) |
+| 19 | [open-seo-mcp-skills](https://github.com/Ryze-AI-Adgent/open-seo-mcp-skills) | 项目资料 | 10,785 | 74.9 | [中文资料](https://ai.xiao-he.top/mcp/open-seo-mcp-skills.html) |
+| 20 | [Figma-Context-MCP](https://github.com/GLips/Figma-Context-MCP) | 项目资料 | 16,367 | 74.9 | [中文资料](https://ai.xiao-he.top/mcp/figma-context-mcp.html) |
 
 ## 数据怎么用
 

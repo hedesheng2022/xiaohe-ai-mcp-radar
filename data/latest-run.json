@@ -1,147 +1,38 @@
 {
-  "captured_at": "2026-11-30T19:35:57.059Z",
+  "captured_at": "2026-12-03T19:37:59.274Z",
   "catalog": {
-    "previous": 2020,
+    "previous": 2038,
     "current": 2038,
     "target": 3000,
     "maximum": 6000
   },
   "admission": {
-    "admittedThisRun": 18,
+    "admittedThisRun": 0,
     "admittedEarlierToday": 0,
-    "dailyAdmissionLimit": 450,
+    "dailyAdmissionLimit": 3,
     "removedThisRun": 0,
-    "eligibleCandidates": 18,
-    "mode": "monthly-review"
+    "eligibleCandidates": 37,
+    "mode": "observe"
   },
   "collection": {
     "githubRequests": 18,
     "githubAuthenticated": true,
-    "githubPageStart": 7,
-    "githubNextPage": 10,
+    "githubPageStart": 6,
+    "githubNextPage": 9,
     "githubPagesPerRun": 3,
-    "githubCandidates": 1683,
+    "githubCandidates": 1687,
     "registryRequests": 12,
-    "registryCandidates": 350,
-    "mergedCandidates": 2030
+    "registryCandidates": 355,
+    "mergedCandidates": 2041
   },
   "trend_counts": {
-    "surging": 20,
-    "rising": 117,
-    "active": 486,
-    "popular": 62,
-    "stable": 1350
+    "surging": 38,
+    "rising": 123,
+    "active": 423,
+    "popular": 52,
+    "stable": 1399
   },
-  "admitted": [
-    {
-      "repository": "es-ine/mcp",
-      "heat_score": 40.1,
-      "metadata_quality_score": 70,
-      "stars": 244
-    },
-    {
-      "repository": "agentapigate/agentapigate-mcp",
-      "heat_score": 29.9,
-      "metadata_quality_score": 75,
-      "stars": 0
-    },
-    {
-      "repository": "nfw-run/crowl-mcp",
-      "heat_score": 29.9,
-      "metadata_quality_score": 75,
-      "stars": 0
-    },
-    {
-      "repository": "admanage-ai/admanage-mcp",
-      "heat_score": 29.8,
-      "metadata_quality_score": 75,
-      "stars": 0
-    },
-    {
-      "repository": "rasidi3112/helios",
-      "heat_score": 29.6,
-      "metadata_quality_score": 78,
-      "stars": 6
-    },
-    {
-      "repository": "sunrichardskt/ai-doll-mcp",
-      "heat_score": 29.4,
-      "metadata_quality_score": 70,
-      "stars": 12
-    },
-    {
-      "repository": "appwrite/mcp",
-      "heat_score": 29.1,
-      "metadata_quality_score": 75,
-      "stars": 73
-    },
-    {
-      "repository": "dsanchezp18/maplestats-mcp",
-      "heat_score": 27.8,
-      "metadata_quality_score": 78,
-      "stars": 9
-    },
-    {
-      "repository": "bartolome69/garmin-mcp",
-      "heat_score": 27.8,
-      "metadata_quality_score": 78,
-      "stars": 8
-    },
-    {
-      "repository": "optimikelabs/optimike-obsidian-mcp",
-      "heat_score": 27.5,
-      "metadata_quality_score": 75,
-      "stars": 43
-    },
-    {
-      "repository": "kubaz2/agentic-filesystem-mcp",
-      "heat_score": 26.2,
-      "metadata_quality_score": 78,
-      "stars": 6
-    },
-    {
-      "repository": "allsmog/mcp-pentest",
-      "heat_score": 25.7,
-      "metadata_quality_score": 83,
-      "stars": 25
-    },
-    {
-      "repository": "superradcompany/microsandbox-mcp",
-      "heat_score": 25.7,
-      "metadata_quality_score": 70,
-      "stars": 23
-    },
-    {
-      "repository": "masihmoafi/rag-mcp",
-      "heat_score": 25.5,
-      "metadata_quality_score": 83,
-      "stars": 9
-    },
-    {
-      "repository": "joshrotenberg/cratesio-mcp",
-      "heat_score": 25,
-      "metadata_quality_score": 70,
-      "stars": 18
-    },
-    {
-      "repository": "whopio/whop-mcp-server",
-      "heat_score": 24.8,
-      "metadata_quality_score": 83,
-      "stars": 5
-    },
-    {
-      "repository": "tiangong-lca/mcp",
-      "heat_score": 22.9,
-      "metadata_quality_score": 83,
-      "stars": 9
-    },
-    {
-      "repository": "marlonluo2018/pandas-mcp-server",
-      "heat_score": 11.6,
-      "metadata_quality_score": 78,
-      "stars": 44
-    }
-  ],
+  "admitted": [],
   "removed": [],
   "warnings": []
 }
