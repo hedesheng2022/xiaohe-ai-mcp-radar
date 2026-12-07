@@ -8,7 +8,7 @@
 - [查看本次采集报告](data/latest-run.json)
 - [了解热度与准入规则](docs/scoring-method.md)
 
-数据快照：`2026-12-07T05:04:13.827Z`。本仓库每天在网站成功发布后同步；如果网站发布失败，GitHub 数据不会抢先更新。
+数据快照：`2026-12-07T07:27:04.859Z`。本仓库每天在网站成功发布后同步；如果网站发布失败，GitHub 数据不会抢先更新。
 
 > 自动采集、热度排名和元数据完整度检查不等于安装实测、安全审计或官方推荐。安装前请回到上游仓库核对 README、权限、许可证和最新版本，并从只读测试开始。
 
@@ -31,11 +31,11 @@
 | 13 | [mobile-mcp](https://github.com/mobile-next/mobile-mcp) | 项目资料 | 11,156 | 76.3 | [中文资料](https://ai.xiao-he.top/mcp/mobile-mcp.html) |
 | 14 | [ida-pro-mcp](https://github.com/mrexodia/ida-pro-mcp) | 项目资料 | 13,707 | 76.2 | [中文资料](https://ai.xiao-he.top/mcp/ida-pro-mcp.html) |
 | 15 | [ha-mcp](https://github.com/homeassistant-ai/ha-mcp) | 项目资料 | 8,317 | 75.4 | [中文资料](https://ai.xiao-he.top/mcp/ha-mcp.html) |
-| 16 | [mouse-mcp](https://github.com/SonicloudTech/mouse-mcp) | 项目资料 | 1,079 | 74.8 | [中文资料](https://ai.xiao-he.top/mcp/mouse-mcp.html) |
-| 17 | [unity-mcp](https://github.com/CoplayDev/unity-mcp) | 项目资料 | 16,488 | 74.7 | [中文资料](https://ai.xiao-he.top/mcp/coplaydev-unity-mcp.html) |
-| 18 | [Figma-Context-MCP](https://github.com/GLips/Figma-Context-MCP) | 项目资料 | 16,399 | 74.5 | [中文资料](https://ai.xiao-he.top/mcp/figma-context-mcp.html) |
-| 19 | [Firecrawl MCP Server](https://github.com/firecrawl/firecrawl-mcp-server) | 搜索与研究 | 8,010 | 74.4 | [中文资料](https://ai.xiao-he.top/mcp/firecrawl-mcp.html) |
-| 20 | [ghidra-mcp](https://github.com/bethington/ghidra-mcp) | 项目资料 | 6,454 | 74.2 | [中文资料](https://ai.xiao-he.top/mcp/ghidra-mcp.html) |
+| 16 | [openharness](https://github.com/autonomous-ai/openharness) | 项目资料 | 1,574 | 75.3 | [中文资料](https://ai.xiao-he.top/mcp/openharness.html) |
+| 17 | [anki-mcp-server-addon](https://github.com/ankimcp/anki-mcp-server-addon) | 项目资料 | 115 | 75 | [中文资料](https://ai.xiao-he.top/mcp/anki-mcp-server-addon.html) |
+| 18 | [mouse-mcp](https://github.com/SonicloudTech/mouse-mcp) | 项目资料 | 1,079 | 74.8 | [中文资料](https://ai.xiao-he.top/mcp/mouse-mcp.html) |
+| 19 | [unity-mcp](https://github.com/CoplayDev/unity-mcp) | 项目资料 | 16,488 | 74.7 | [中文资料](https://ai.xiao-he.top/mcp/coplaydev-unity-mcp.html) |
+| 20 | [Figma-Context-MCP](https://github.com/GLips/Figma-Context-MCP) | 项目资料 | 16,399 | 74.4 | [中文资料](https://ai.xiao-he.top/mcp/figma-context-mcp.html) |
 
 ## 数据怎么用
 
