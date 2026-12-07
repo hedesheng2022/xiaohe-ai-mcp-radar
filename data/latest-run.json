@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-07T07:27:04.859Z",
+  "captured_at": "2026-12-07T19:47:00.980Z",
   "catalog": {
     "previous": 2038,
     "current": 2038,
@@ -11,26 +11,26 @@
     "admittedEarlierToday": 0,
     "dailyAdmissionLimit": 3,
     "removedThisRun": 0,
-    "eligibleCandidates": 39,
+    "eligibleCandidates": 55,
     "mode": "observe"
   },
   "collection": {
     "githubRequests": 18,
     "githubAuthenticated": true,
-    "githubPageStart": 3,
-    "githubNextPage": 6,
+    "githubPageStart": 6,
+    "githubNextPage": 9,
     "githubPagesPerRun": 3,
-    "githubCandidates": 1655,
+    "githubCandidates": 1688,
     "registryRequests": 12,
-    "registryCandidates": 353,
-    "mergedCandidates": 2003
+    "registryCandidates": 351,
+    "mergedCandidates": 2037
   },
   "trend_counts": {
-    "surging": 44,
-    "rising": 101,
-    "active": 265,
-    "popular": 49,
-    "stable": 1576
+    "surging": 47,
+    "rising": 122,
+    "active": 319,
+    "popular": 50,
+    "stable": 1497
   },
   "admitted": [],
   "removed": [],
