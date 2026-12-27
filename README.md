@@ -1,41 +1,100 @@
-# 小贺 AI MCP Radar
+# Awesome MCP Servers 中文精选与每日热度榜｜小贺 AI MCP Radar
 
-持续更新的 MCP 中文目录与热度快照。当前收录 **2038** 个条目，其中 22 个为人工整理的重点条目，2016 个来自 GitHub Search 和 Official MCP Registry 的自动采集与筛选。
+> **Awesome Chinese MCP Servers Directory & Daily Rising Radar for Codex, Claude Code, and Cursor**
+>
+> 每日自动追踪 GitHub 与 Official MCP Registry 的公开活跃度、7 日 Stars 飙升榜与中文接入指南。当前收录 **2038** 个 MCP Server，已沉淀 **12** 篇基于官方 README 逐篇审读的中文安装与配置指南。
+>
+> **快捷入口**：[MCP 中文目录](https://ai.xiao-he.top/mcp.html) · [Codex 配置教程](https://ai.xiao-he.top/codex-config-toml.html) · [Claude Code 接入指南](https://ai.xiao-he.top/claude-code-api-config.html) · [小贺 API（主推）](https://api.xiao-he-ai.com/) · [小贺 AI 网页版](https://www.xiao-he-ai.com/) · [服务状态](https://status.xiao-he.top/status/xiaohe)
+>
+> **联系与反馈**：微信 Hedgpt · QQ 1817786181 · 邮箱 xiaohetongxue8@gmail.com
 
-- [浏览完整中文 MCP 目录](https://ai.xiao-he.top/mcp.html)
-- [下载 JSON](data/mcp-directory.json)
-- [下载 CSV](data/mcp-directory.csv)
-- [查看本次采集报告](data/latest-run.json)
-- [了解热度与准入规则](docs/scoring-method.md)
+- 完整检索：[浏览完整中文 MCP 目录（支持分类与搜索）](https://ai.xiao-he.top/mcp.html)
+- 社区周报：[本周飙升 MCP 中文速递（可直接参考）](docs/weekly-hot-digest.md)
+- 开放数据：[JSON 数据集](data/mcp-directory.json) · [CSV 表格](data/mcp-directory.csv) · [本次采集报告](data/latest-run.json) · [排序与准入规则](docs/scoring-method.md)
 
 数据快照：`2026-12-21T20:11:30.629Z`。本仓库每天在网站成功发布后同步；如果网站发布失败，GitHub 数据不会抢先更新。
 
 > 自动采集、热度排名和元数据完整度检查不等于安装实测、安全审计或官方推荐。安装前请回到上游仓库核对 README、权限、许可证和最新版本，并从只读测试开始。
 
-## 当前 Top 20
+## 按场景快速找 MCP
 
-| 排名 | MCP | 分类 | Stars | 热度 | 详情 |
+[项目资料 (2011)](https://ai.xiao-he.top/mcp.html?category=%E9%A1%B9%E7%9B%AE%E8%B5%84%E6%96%99#mcp-directory) · [数据库 (6)](https://ai.xiao-he.top/mcp.html?category=%E6%95%B0%E6%8D%AE%E5%BA%93#mcp-directory) · [搜索与研究 (2)](https://ai.xiao-he.top/mcp.html?category=%E6%90%9C%E7%B4%A2%E4%B8%8E%E7%A0%94%E7%A9%B6#mcp-directory) · [技术文档 (2)](https://ai.xiao-he.top/mcp.html?category=%E6%8A%80%E6%9C%AF%E6%96%87%E6%A1%A3#mcp-directory) · [浏览器与测试 (2)](https://ai.xiao-he.top/mcp.html?category=%E6%B5%8F%E8%A7%88%E5%99%A8%E4%B8%8E%E6%B5%8B%E8%AF%95#mcp-directory) · [设计与内容 (2)](https://ai.xiao-he.top/mcp.html?category=%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%86%85%E5%AE%B9#mcp-directory) · [云平台与部署 (2)](https://ai.xiao-he.top/mcp.html?category=%E4%BA%91%E5%B9%B3%E5%8F%B0%E4%B8%8E%E9%83%A8%E7%BD%B2#mcp-directory) · [文件与自动化 (2)](https://ai.xiao-he.top/mcp.html?category=%E6%96%87%E4%BB%B6%E4%B8%8E%E8%87%AA%E5%8A%A8%E5%8C%96#mcp-directory) · [知识与文档 (2)](https://ai.xiao-he.top/mcp.html?category=%E7%9F%A5%E8%AF%86%E4%B8%8E%E6%96%87%E6%A1%A3#mcp-directory) · [数据与检索 (2)](https://ai.xiao-he.top/mcp.html?category=%E6%95%B0%E6%8D%AE%E4%B8%8E%E6%A3%80%E7%B4%A2#mcp-directory) · [代码与协作 (1)](https://ai.xiao-he.top/mcp.html?category=%E4%BB%A3%E7%A0%81%E4%B8%8E%E5%8D%8F%E4%BD%9C#mcp-directory) · [生活与出行 (1)](https://ai.xiao-he.top/mcp.html?category=%E7%94%9F%E6%B4%BB%E4%B8%8E%E5%87%BA%E8%A1%8C#mcp-directory)
+
+## 🔥 7 日飙升 Top 10（按真实公开 Stars 增量自动更新）
+
+| 排名 | MCP Server | 分类 | 7 日新增 Stars | 总 Stars | 中文指南 |
 | ---: | --- | --- | ---: | ---: | --- |
-| 1 | [Exa MCP](https://github.com/exa-labs/exa-mcp-server) | 搜索与研究 | 5,360 | 93.7 | [中文资料](https://ai.xiao-he.top/mcp/exa-mcp.html) |
-| 2 | [apify-mcp-server](https://github.com/apify/apify-mcp-server) | 项目资料 | 21,886 | 92 | [中文资料](https://ai.xiao-he.top/mcp/apify-mcp-server.html) |
-| 3 | [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) | 项目资料 | 50,201 | 91.9 | [中文资料](https://ai.xiao-he.top/mcp/codebase-memory-mcp.html) |
-| 4 | [GitHub MCP Server](https://github.com/github/github-mcp-server) | 代码与协作 | 35,431 | 91.8 | [中文资料](https://ai.xiao-he.top/mcp/github-mcp.html) |
-| 5 | [Context7](https://github.com/upstash/context7) | 技术文档 | 66,731 | 91.6 | [中文资料](https://ai.xiao-he.top/mcp/context7.html) |
-| 6 | [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) | 浏览器与测试 | 64,003 | 91.5 | [中文资料](https://ai.xiao-he.top/mcp/chrome-devtools-mcp.html) |
-| 7 | [xiaohongshu-mcp](https://github.com/xpzouying/xiaohongshu-mcp) | 项目资料 | 17,819 | 91.5 | [中文资料](https://ai.xiao-he.top/mcp/xiaohongshu-mcp.html) |
-| 8 | [open-seo-mcp-claude-skills](https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills) | 项目资料 | 13,066 | 91.4 | [中文资料](https://ai.xiao-he.top/mcp/open-seo-mcp-skills.html) |
-| 9 | [Playwright MCP](https://github.com/microsoft/playwright-mcp) | 浏览器与测试 | 41,272 | 91.4 | [中文资料](https://ai.xiao-he.top/mcp/playwright-mcp.html) |
-| 10 | [MCP Toolbox for Databases](https://github.com/googleapis/mcp-toolbox) | 数据库 | 17,313 | 91.4 | [中文资料](https://ai.xiao-he.top/mcp/mcp-toolbox-databases.html) |
-| 11 | [n8n-mcp](https://github.com/czlonkowski/n8n-mcp) | 项目资料 | 23,434 | 91.4 | [中文资料](https://ai.xiao-he.top/mcp/n8n-mcp.html) |
-| 12 | [mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | 项目资料 | 40,285 | 91.2 | [中文资料](https://ai.xiao-he.top/mcp/blender-mcp.html) |
-| 13 | [unity-mcp](https://github.com/CoplayDev/unity-mcp) | 项目资料 | 16,848 | 90.6 | [中文资料](https://ai.xiao-he.top/mcp/coplaydev-unity-mcp.html) |
-| 14 | [mobile-mcp](https://github.com/mobile-next/mobile-mcp) | 项目资料 | 11,479 | 89.9 | [中文资料](https://ai.xiao-he.top/mcp/mobile-mcp.html) |
-| 15 | [Windows-MCP](https://github.com/CursorTouch/Windows-MCP) | 项目资料 | 13,109 | 89.8 | [中文资料](https://ai.xiao-he.top/mcp/windows-mcp.html) |
-| 16 | [ha-mcp](https://github.com/homeassistant-ai/ha-mcp) | 项目资料 | 8,507 | 89.4 | [中文资料](https://ai.xiao-he.top/mcp/ha-mcp.html) |
-| 17 | [Figma-Context-MCP](https://github.com/GLips/Figma-Context-MCP) | 项目资料 | 16,464 | 89.3 | [中文资料](https://ai.xiao-he.top/mcp/figma-context-mcp.html) |
-| 18 | [Firecrawl MCP Server](https://github.com/firecrawl/firecrawl-mcp-server) | 搜索与研究 | 8,109 | 89.2 | [中文资料](https://ai.xiao-he.top/mcp/firecrawl-mcp.html) |
-| 19 | [ida-pro-mcp](https://github.com/mrexodia/ida-pro-mcp) | 项目资料 | 13,824 | 88.2 | [中文资料](https://ai.xiao-he.top/mcp/ida-pro-mcp.html) |
-| 20 | [ghidra-mcp](https://github.com/bethington/ghidra-mcp) | 项目资料 | 6,536 | 88.2 | [中文资料](https://ai.xiao-he.top/mcp/ghidra-mcp.html) |
+| 1 | [Exa MCP](https://github.com/exa-labs/exa-mcp-server) | 搜索与研究 | +5,360 | 5,360 | [中文资料](https://ai.xiao-he.top/mcp/exa-mcp.html) |
+| 2 | [mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | 项目资料 | +2,220 | 40,285 | [中文资料](https://ai.xiao-he.top/mcp/blender-mcp.html) |
+| 3 | [apify-mcp-server](https://github.com/apify/apify-mcp-server) | 项目资料 | +1,828 | 21,886 | [中文资料](https://ai.xiao-he.top/mcp/apify-mcp-server.html) |
+| 4 | [open-seo-mcp-claude-skills](https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills) | 项目资料 | +1,295 | 13,066 | [中文资料](https://ai.xiao-he.top/mcp/open-seo-mcp-skills.html) |
+| 5 | [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) | 浏览器与测试 | +1,114 | 64,003 | [深度中文指南](https://ai.xiao-he.top/mcp/chrome-devtools-mcp.html) |
+| 6 | [google-ads-meta-ads-mcp](https://github.com/irinabuht12-oss/google-ads-meta-ads-mcp) | 项目资料 | +770 | 9,809 | [中文资料](https://ai.xiao-he.top/mcp/google-ads-meta-ads-mcp.html) |
+| 7 | [Context7](https://github.com/upstash/context7) | 技术文档 | +560 | 66,731 | [深度中文指南](https://ai.xiao-he.top/mcp/context7.html) |
+| 8 | [Playwright MCP](https://github.com/microsoft/playwright-mcp) | 浏览器与测试 | +446 | 41,272 | [深度中文指南](https://ai.xiao-he.top/mcp/playwright-mcp.html) |
+| 9 | [Windows-MCP](https://github.com/CursorTouch/Windows-MCP) | 项目资料 | +446 | 13,109 | [中文资料](https://ai.xiao-he.top/mcp/windows-mcp.html) |
+| 10 | [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) | 项目资料 | +342 | 50,201 | [中文资料](https://ai.xiao-he.top/mcp/codebase-memory-mcp.html) |
+
+## 📚 已精修中文接入与避坑指南（12 篇，持续每日新增）
+
+以下条目已基于官方仓库 README 逐篇整理用途边界、Codex / Claude Code / Cursor 接入命令与常见注意事项：
+
+| MCP Server | 分类 | Stars | 适用场景 | 详情 |
+| --- | --- | ---: | --- | --- |
+| [GitHub MCP Server](https://github.com/github/github-mcp-server) | 代码与协作 | 35,431 | 把仓库、Issue、Pull Request 和 Actions 状态接入编码助手的项目工作流。 | [中文接入指南](https://ai.xiao-he.top/mcp/github-mcp.html) |
+| [Context7](https://github.com/upstash/context7) | 技术文档 | 66,731 | 按具体技术库和版本检索近期文档，减少编码助手引用过时 API 的概率。 | [中文接入指南](https://ai.xiao-he.top/mcp/context7.html) |
+| [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) | 浏览器与测试 | 64,003 | 把 Chrome DevTools 的页面、网络与性能诊断能力提供给编码助手。 | [中文接入指南](https://ai.xiao-he.top/mcp/chrome-devtools-mcp.html) |
+| [Playwright MCP](https://github.com/microsoft/playwright-mcp) | 浏览器与测试 | 41,272 | 让编码助手通过结构化页面信息执行浏览器检查、交互和回归验证。 | [中文接入指南](https://ai.xiao-he.top/mcp/playwright-mcp.html) |
+| [unity-mcp](https://github.com/CoplayDev/unity-mcp) | 项目资料 | 16,848 | Unity MCP acts as a bridge between AI assistants and you | [中文接入指南](https://ai.xiao-he.top/mcp/coplaydev-unity-mcp.html) |
+| [ha-mcp](https://github.com/homeassistant-ai/ha-mcp) | 项目资料 | 8,507 | Configure and automate Home Assistant with Claude, ChatG | [中文接入指南](https://ai.xiao-he.top/mcp/ha-mcp.html) |
+| [Awwwards-mcp](https://github.com/INSANE0777/Awwwards-mcp) | 项目资料 | 1,350 | Free, open-source MCP server that gives AI coding agents | [中文接入指南](https://ai.xiao-he.top/mcp/awwwards-mcp.html) |
+| [davinci-resolve-mcp](https://github.com/samuelgursky/davinci-resolve-mcp) | 项目资料 | 4,897 | MCP server integration for DaVinci Resolve Studio | [中文接入指南](https://ai.xiao-he.top/mcp/davinci-resolve-mcp.html) |
+| [linkedin-mcp-server](https://github.com/stickerdaniel/linkedin-mcp-server) | 项目资料 | 4,549 | Open-source MCP server for LinkedIn. Give any MCP-compat | [中文接入指南](https://ai.xiao-he.top/mcp/linkedin-mcp-server.html) |
+| [magic-mcp](https://github.com/21st-dev/magic-mcp) | 设计与内容 | 7,149 | 围绕React界面组件生成与设计素材开展前端创作的Magic MCP项目。 It's like v0, but  | [中文接入指南](https://ai.xiao-he.top/mcp/magic-mcp.html) |
+| [gemini-notebook-mcp-cli](https://github.com/jacob-bd/gemini-notebook-mcp-cli) | 项目资料 | 6,761 | Programmatic access to Gemini Notebook - via command-lin | [中文接入指南](https://ai.xiao-he.top/mcp/gemini-notebook-mcp-cli.html) |
+| [Filesystem MCP Server](https://github.com/modelcontextprotocol/servers) | 文件与自动化 | 93,067 | 只把明确列出的本地目录暴露给助手，用于读取、搜索和受控文件操作。 | [中文接入指南](https://ai.xiao-he.top/mcp/filesystem-mcp.html) |
+
+## ⚡ 30 秒接入速查（Codex / Claude Code）
+
+安装前建议先阅读 [Codex 只读验证示例](examples/codex-read-only.md) 或 [Claude Code 只读验证示例](examples/claude-code-read-only.md)，确认权限后再接入：
+
+```bash
+# Codex CLI 添加 stdio MCP 示例（以实际项目官方 README 命令为准）
+codex mcp add <name> npx "<package@latest>"
+
+# Claude Code 添加 MCP 示例
+claude mcp add <name> npx "<package@latest>"
+```
+
+如果你在国内网络环境配置 Codex 或 Claude Code，可参考：
+- [Codex config.toml 路径与第三方 Provider 配置](https://ai.xiao-he.top/codex-config-toml.html)
+- [Claude Code 第三方 API 配置与排错](https://ai.xiao-he.top/claude-code-api-config.html)
+- [小贺 API（国内直连 GPT / Claude 模型，主推 `api.xiao-he-ai.com`，旧地址 `api.xiao-he.top` 持续兼容）](https://api.xiao-he-ai.com/)
+
+## 当前综合热度 Top 20
+
+| 排名 | MCP | 分类 | Stars | 7日增长 | 热度 | 详情 |
+| ---: | --- | --- | ---: | ---: | ---: | --- |
+| 1 | [Exa MCP](https://github.com/exa-labs/exa-mcp-server) | 搜索与研究 | 5,360 | +5,360 | 93.7 | [中文资料](https://ai.xiao-he.top/mcp/exa-mcp.html) |
+| 2 | [apify-mcp-server](https://github.com/apify/apify-mcp-server) | 项目资料 | 21,886 | +1,828 | 92 | [中文资料](https://ai.xiao-he.top/mcp/apify-mcp-server.html) |
+| 3 | [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) | 项目资料 | 50,201 | +342 | 91.9 | [中文资料](https://ai.xiao-he.top/mcp/codebase-memory-mcp.html) |
+| 4 | [GitHub MCP Server](https://github.com/github/github-mcp-server) | 代码与协作 | 35,431 | +331 | 91.8 | [深度中文指南](https://ai.xiao-he.top/mcp/github-mcp.html) |
+| 5 | [Context7](https://github.com/upstash/context7) | 技术文档 | 66,731 | +560 | 91.6 | [深度中文指南](https://ai.xiao-he.top/mcp/context7.html) |
+| 6 | [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) | 浏览器与测试 | 64,003 | +1,114 | 91.5 | [深度中文指南](https://ai.xiao-he.top/mcp/chrome-devtools-mcp.html) |
+| 7 | [xiaohongshu-mcp](https://github.com/xpzouying/xiaohongshu-mcp) | 项目资料 | 17,819 | +186 | 91.5 | [中文资料](https://ai.xiao-he.top/mcp/xiaohongshu-mcp.html) |
+| 8 | [open-seo-mcp-claude-skills](https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills) | 项目资料 | 13,066 | +1,295 | 91.4 | [中文资料](https://ai.xiao-he.top/mcp/open-seo-mcp-skills.html) |
+| 9 | [Playwright MCP](https://github.com/microsoft/playwright-mcp) | 浏览器与测试 | 41,272 | +446 | 91.4 | [深度中文指南](https://ai.xiao-he.top/mcp/playwright-mcp.html) |
+| 10 | [MCP Toolbox for Databases](https://github.com/googleapis/mcp-toolbox) | 数据库 | 17,313 | +130 | 91.4 | [中文资料](https://ai.xiao-he.top/mcp/mcp-toolbox-databases.html) |
+| 11 | [n8n-mcp](https://github.com/czlonkowski/n8n-mcp) | 项目资料 | 23,434 | +74 | 91.4 | [中文资料](https://ai.xiao-he.top/mcp/n8n-mcp.html) |
+| 12 | [mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | 项目资料 | 40,285 | +2,220 | 91.2 | [中文资料](https://ai.xiao-he.top/mcp/blender-mcp.html) |
+| 13 | [unity-mcp](https://github.com/CoplayDev/unity-mcp) | 项目资料 | 16,848 | +286 | 90.6 | [深度中文指南](https://ai.xiao-he.top/mcp/coplaydev-unity-mcp.html) |
+| 14 | [mobile-mcp](https://github.com/mobile-next/mobile-mcp) | 项目资料 | 11,479 | +244 | 89.9 | [中文资料](https://ai.xiao-he.top/mcp/mobile-mcp.html) |
+| 15 | [Windows-MCP](https://github.com/CursorTouch/Windows-MCP) | 项目资料 | 13,109 | +446 | 89.8 | [中文资料](https://ai.xiao-he.top/mcp/windows-mcp.html) |
+| 16 | [ha-mcp](https://github.com/homeassistant-ai/ha-mcp) | 项目资料 | 8,507 | +137 | 89.4 | [深度中文指南](https://ai.xiao-he.top/mcp/ha-mcp.html) |
+| 17 | [Figma-Context-MCP](https://github.com/GLips/Figma-Context-MCP) | 项目资料 | 16,464 | +46 | 89.3 | [中文资料](https://ai.xiao-he.top/mcp/figma-context-mcp.html) |
+| 18 | [Firecrawl MCP Server](https://github.com/firecrawl/firecrawl-mcp-server) | 搜索与研究 | 8,109 | +78 | 89.2 | [中文资料](https://ai.xiao-he.top/mcp/firecrawl-mcp.html) |
+| 19 | [ida-pro-mcp](https://github.com/mrexodia/ida-pro-mcp) | 项目资料 | 13,824 | +98 | 88.2 | [中文资料](https://ai.xiao-he.top/mcp/ida-pro-mcp.html) |
+| 20 | [ghidra-mcp](https://github.com/bethington/ghidra-mcp) | 项目资料 | 6,536 | +65 | 88.2 | [中文资料](https://ai.xiao-he.top/mcp/ghidra-mcp.html) |
 
 ## 数据怎么用
 
@@ -49,7 +108,7 @@
 
 ## 更新节奏
 
-日常运行会采集候选、计算热度、按阈值准入并生成网站页面。每月复盘时可以按当前热度替换低价值条目。具体变化见 [CHANGELOG.md](CHANGELOG.md)。
+日常运行会刷新公开元数据、7 日增长和活跃度快照，并在观察期严格控制新增门槛（仅爆款例外准入），同时持续扩充逐篇审读的中文接入指南。具体变化见 [CHANGELOG.md](CHANGELOG.md)。
 
 ## 参与维护
 

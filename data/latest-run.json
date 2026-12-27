@@ -11,27 +11,27 @@
     "admittedEarlierToday": 0,
     "dailyAdmissionLimit": 3,
     "removedThisRun": 0,
-    "eligibleCandidates": 80,
+    "eligibleCandidates": 100,
     "mode": "observe"
   },
   "collection": {
     "githubRequests": 18,
     "githubAuthenticated": true,
-    "githubPageStart": 3,
-    "githubNextPage": 6,
+    "githubPageStart": 6,
+    "githubNextPage": 9,
     "githubPagesPerRun": 3,
-    "githubCandidates": 1649,
+    "githubCandidates": 1696,
     "registryRequests": 12,
     "registryCandidates": 345,
-    "mergedCandidates": 1989
+    "mergedCandidates": 2040
   },
   "trend_counts": {
-    "surging": 37,
-    "rising": 121,
-    "active": 356,
-    "stable": 844,
-    "popular": 50,
-    "cooling": 627
+    "surging": 43,
+    "rising": 124,
+    "active": 352,
+    "popular": 47,
+    "stable": 760,
+    "cooling": 709
   },
   "admitted": [],
   "removed": [],
