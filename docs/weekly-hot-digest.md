@@ -1,6 +1,6 @@
-# 本周 GitHub 飙升 MCP Server 中文速递（2026-12-29）
+# 本周 GitHub 飙升 MCP Server 中文速递（2027-01-01）
 
-> 数据基于 `2026-12-29T19:36:08.745Z` 公开快照自动生成。热度与 7 日 Stars 增量仅反映公开关注度，不代表安装实测、安全审计或官方推荐。
+> 数据基于 `2027-01-01T19:50:40.131Z` 公开快照自动生成。热度与 7 日 Stars 增量仅反映公开关注度，不代表安装实测、安全审计或官方推荐。
 
 ## 本期 7 日飙升 Top 10
 
@@ -57,11 +57,11 @@
 ## 已整理的重点中文安装指南
 
 - **Chrome DevTools MCP**（浏览器与测试）：https://ai.xiao-he.top/mcp/chrome-devtools-mcp.html
+- **Context7**（技术文档）：https://ai.xiao-he.top/mcp/context7.html
 - **Playwright MCP**（浏览器与测试）：https://ai.xiao-he.top/mcp/playwright-mcp.html
 - **Filesystem MCP Server**（文件与自动化）：https://ai.xiao-he.top/mcp/filesystem-mcp.html
-- **Context7**（技术文档）：https://ai.xiao-he.top/mcp/context7.html
-- **GitHub MCP Server**（代码与协作）：https://ai.xiao-he.top/mcp/github-mcp.html
 - **unity-mcp**（项目资料）：https://ai.xiao-he.top/mcp/coplaydev-unity-mcp.html
+- **GitHub MCP Server**（代码与协作）：https://ai.xiao-he.top/mcp/github-mcp.html
 - **mcp-for-blender**（项目资料）：https://ai.xiao-he.top/mcp/blender-mcp.html
 - **Windows-MCP**（项目资料）：https://ai.xiao-he.top/mcp/windows-mcp.html
 - **ha-mcp**（项目资料）：https://ai.xiao-he.top/mcp/ha-mcp.html
